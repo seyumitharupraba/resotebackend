@@ -3,7 +3,7 @@ spring:
     name: sewmi-backend
   data:
     mongodb:
-      uri: mongodb+srv://mbaasatheef_db_user:znKYZ6wKAhjOOJgp@sewmi.lwkspts.mongodb.net/sewmi?retryWrites=true&w=majority
+      uri: mongodb+srv:/sewmi:5bU4NSnCKmqLsTpy@sewmi.ku8ou9v.mongodb.net/sewmi?retryWrites=true&w=majority
 
 server:
   port: 8080
