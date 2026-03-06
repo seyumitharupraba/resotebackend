@@ -15,7 +15,7 @@ public class MongoConfig {
     @Bean
     @Primary  // Ensures this overrides any auto-configured client
     public MongoClient mongoClient() {
-        String uri = "mongodb+srv://mbaasatheef_db_user:znKYZ6wKAhjOOJgp@sewmi.lwkspts.mongodb.net/sewmi?retryWrites=true&w=majority";
+        String uri = "mongodb+srv://sewmi:5bU4NSnCKmqLsTpy@sewmi.ku8ou9v.mongodb.net/sewmi?retryWrites=true&w=majority";
         System.out.println(">>> FORCING Atlas MongoDB URI: " + uri);  // Log to confirm it's used
 
         ConnectionString connectionString = new ConnectionString(uri);
